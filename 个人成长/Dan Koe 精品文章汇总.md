@@ -1,6 +1,5 @@
-已修正：删除了文件头行；把断裂的图片/文章 URL 合并；把站内相对链接补全为 `https://x.com/...`；把 `https://x.com/@用户名` 改为 `https://x.com/用户名`；并补全了 bash 代码块围栏。
 
-````markdown
+
 [![](https://pbs.twimg.com/profile_images/2113155075942285312/dYkpa2QZ_bigger.jpg)](https://x.com/leo_xiaolei)
 [刘老板![](https://pbs.twimg.com/profile_images/2008452174083485698/WaDlss-k_bigger.jpg)](https://x.com/leo_xiaolei)
 
@@ -572,4 +571,4 @@ xwm mcp install claude --write
 相关
 
 [查看引用](https://x.com/leo_xiaolei/status/2129890228945166551/quotes)
-````
+
