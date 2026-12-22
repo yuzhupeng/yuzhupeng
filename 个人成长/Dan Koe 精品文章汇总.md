@@ -30,7 +30,7 @@ Dan Koe 精品文章汇总（用 X 创意工坊 CLI 创造的长文）
   * 数据参考：62.3 万浏览 · 7,879 收藏 · 4,610 赞｜质量分 97.73
   * Dan Koe 原文：[The most important skill to learn in the next 10 years 未来十年内最重要的技能](https://letters.thedankoe.com/p/the-most-important-skill-to-learn)
 
-[![](https://pbs.twimg.com/profile_images/2109932975660105728/Ne_NXFR3_bigger.jpg)](https://x.com/ChrisHKAI)
+
 
 
 
@@ -64,7 +64,7 @@ Dan Koe 精品文章汇总（用 X 创意工坊 CLI 创造的长文）
   * 数据参考：13.7 万浏览 · 2,007 收藏 · 1,160 赞｜质量分 97.89
   * Dan Koe 原文：[How to fix your entire life in 1 day](https://letters.thedankoe.com/p/how-to-fix-your-entire-life-in-1)（[X 现象级原帖](https://x.com/thedankoe/status/2010751592346030461)）
 
-[![](https://pbs.twimg.com/profile_images/2109932975660105728/Ne_NXFR3_bigger.jpg)](https://x.com/ChrisHKAI)
+
 
 
 
@@ -98,7 +98,7 @@ Dan Koe 2.6亿的的章，纯干货，这篇内容会非常硬核、非常全 �
   * 数据参考：23.1 万浏览 · 3,059 收藏 · 1,925 赞｜质量分 97.76
   * Dan Koe 原文：[How to launch into a completely new life 如何开启全新的人生](https://letters.thedankoe.com/p/how-to-launch-into-a-completely-new-ef8)
 
-[![](https://pbs.twimg.com/profile_images/2109932975660105728/Ne_NXFR3_bigger.jpg)](https://x.com/ChrisHKAI)
+
 
 
 
@@ -132,7 +132,7 @@ Dan Koe 2.6亿的的章，纯干货，这篇内容会非常硬核、非常全 �
   * 数据参考：8.6 万浏览 · 726 收藏 · 430 赞｜质量分 90.53
   * Dan Koe 原文：[Give me 20 minutes and i’ll make you impossible to manipulate 给我20分钟，我就让你变得难以操控](https://letters.thedankoe.com/p/give-me-20-minutes-and-ill-make-you)
 
-[![](https://pbs.twimg.com/profile_images/2109932975660105728/Ne_NXFR3_bigger.jpg)](https://x.com/ChrisHKAI)
+
 
 
 
@@ -210,7 +210,7 @@ Dan Koe 2.6亿的的章，纯干货，这篇内容会非常硬核、非常全 �
   * 数据参考：9.2 万浏览 · 1,128 收藏 · 745 赞｜质量分 96.07
   * Dan Koe 原文：[If you have multiple interests, do not waste the next 2-3 years 如果你有多重兴趣，千万不要浪费接下来的2-3年](https://letters.thedankoe.com/p/if-you-have-multiple-interests-do)
 
-[![](https://pbs.twimg.com/profile_images/2109932975660105728/Ne_NXFR3_bigger.jpg)](https://x.com/ChrisHKAI)
+
 
 
 
@@ -244,7 +244,7 @@ Dan Koe 2.6亿的的章，纯干货，这篇内容会非常硬核、非常全 �
   * 数据参考：发布首日即破 2.0 万浏览 · 246 收藏（持续攀升中）
   * Dan Koe 原文：[The influencer is dead. The Age of Experience is here. 网红已经去世了。体验时代已经到来。](https://letters.thedankoe.com/p/the-influencer-is-dead-the-age-of)
 
-[![](https://pbs.twimg.com/profile_images/2109932975660105728/Ne_NXFR3_bigger.jpg)](https://x.com/ChrisHKAI)
+
 
 
 
@@ -319,7 +319,7 @@ Mr Panda
   * 数据参考：3.3 万浏览 · 345 收藏 · 246 赞｜质量分 88.44
   * Dan Koe 原文：[I'm begging you to write more essays 我求你多写点论文](https://letters.thedankoe.com/p/im-begging-you-to-write-more-essays)
 
-[![](https://pbs.twimg.com/profile_images/2109932975660105728/Ne_NXFR3_bigger.jpg)](https://x.com/ChrisHKAI)
+
 
 
 
@@ -399,7 +399,7 @@ Leo
   * 数据参考：5.3 万浏览 · 776 收藏 · 541 赞｜质量分 96.25
   * Dan Koe 原文：[The deep work routine that changed my life 那个改变我生活的深度工作习惯](https://letters.thedankoe.com/p/the-deep-work-routine-that-changed-651)
 
-[![](https://pbs.twimg.com/profile_images/2109932975660105728/Ne_NXFR3_bigger.jpg)](https://x.com/ChrisHKAI)
+
 
 
 
