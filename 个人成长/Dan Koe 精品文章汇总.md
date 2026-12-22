@@ -1,8 +1,6 @@
 
 
-[![](https://pbs.twimg.com/profile_images/2113155075942285312/dYkpa2QZ_bigger.jpg)](https://x.com/leo_xiaolei)
-[刘老板![](https://pbs.twimg.com/profile_images/2008452174083485698/WaDlss-k_bigger.jpg)](https://x.com/leo_xiaolei)
-
+ 
 [![图像](https://pbs.twimg.com/media/HY7iQIKawAAzWiM?format=png&name=small)](https://x.com/leo_xiaolei/article/2129890228945166551/media/2129888440489787392)
 
 Dan Koe 精品文章汇总（用 X 创意工坊 CLI 创造的长文）
@@ -13,8 +11,7 @@ Dan Koe 精品文章汇总（用 X 创意工坊 CLI 创造的长文）
 
 549
 
-[4.4万](https://x.com/leo_xiaolei/status/2129890228945166551/analytics)
-
+ 
 如果你过去一年常刷 X（Twitter），大概率绕不开一个名字：Dan Koe（[@thedankoe](https://x.com/thedankoe)）。
 
 他是畅销书 The Art of Focus 的作者、周刊 future/proof 的主理人，也是当下英文创作者圈最具代表性的「一人公司」与「高能动性」布道者之一。他的文章横跨认知心理学、自我重塑、深度工作、公开写作与 AI 时代的个人商业，不灌鸡汤，擅长把复杂的方法论拆成当天就能落地的系统框架。2026 年初，他的一篇《如何在 1 天内彻底重启你的人生》在 X 上拿下近 3 亿阅读与百万收藏，直接带火了中文区一整波 Dan Koe 译文热潮。
