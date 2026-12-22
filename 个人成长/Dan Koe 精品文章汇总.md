@@ -5,11 +5,7 @@
 
 Dan Koe 精品文章汇总（用 X 创意工坊 CLI 创造的长文）
 
-20
-
-148
-
-549
+ 
 
  
 如果你过去一年常刷 X（Twitter），大概率绕不开一个名字：Dan Koe（[@thedankoe](https://x.com/thedankoe)）。
@@ -36,9 +32,7 @@ Dan Koe 精品文章汇总（用 X 创意工坊 CLI 创造的长文）
 
 [![](https://pbs.twimg.com/profile_images/2109932975660105728/Ne_NXFR3_bigger.jpg)](https://x.com/ChrisHKAI)
 
-Chris
 
-@ChrisHKAI
 
 ·
 
@@ -76,9 +70,7 @@ Chris
 
 [![](https://pbs.twimg.com/profile_images/2109932975660105728/Ne_NXFR3_bigger.jpg)](https://x.com/ChrisHKAI)
 
-Chris
 
-@ChrisHKAI
 
 ·
 
@@ -116,9 +108,7 @@ Dan Koe 2.6亿的的章，纯干货，这篇内容会非常硬核、非常全 �
 
 [![](https://pbs.twimg.com/profile_images/2109932975660105728/Ne_NXFR3_bigger.jpg)](https://x.com/ChrisHKAI)
 
-Chris
 
-@ChrisHKAI
 
 ·
 
@@ -156,9 +146,7 @@ Chris
 
 [![](https://pbs.twimg.com/profile_images/2109932975660105728/Ne_NXFR3_bigger.jpg)](https://x.com/ChrisHKAI)
 
-Chris
 
-@ChrisHKAI
 
 ·
 
@@ -244,9 +232,7 @@ Chris
 
 [![](https://pbs.twimg.com/profile_images/2109932975660105728/Ne_NXFR3_bigger.jpg)](https://x.com/ChrisHKAI)
 
-Chris
 
-@ChrisHKAI
 
 ·
 
@@ -284,9 +270,7 @@ Chris
 
 [![](https://pbs.twimg.com/profile_images/2109932975660105728/Ne_NXFR3_bigger.jpg)](https://x.com/ChrisHKAI)
 
-Chris
 
-@ChrisHKAI
 
 ·
 
@@ -370,9 +354,7 @@ Mr Panda
 
 [![](https://pbs.twimg.com/profile_images/2109932975660105728/Ne_NXFR3_bigger.jpg)](https://x.com/ChrisHKAI)
 
-Chris
 
-@ChrisHKAI
 
 ·
 
@@ -456,9 +438,7 @@ Leo
 
 [![](https://pbs.twimg.com/profile_images/2109932975660105728/Ne_NXFR3_bigger.jpg)](https://x.com/ChrisHKAI)
 
-Chris
 
-@ChrisHKAI
 
 ·
 
